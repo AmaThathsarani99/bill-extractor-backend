@@ -1,0 +1,22 @@
+Invoice Number : 012345111
+Date: 02/02/2026
+TOTAL DUE :
+INVOICE $ 200.00
+
+eee
+Bill To: Your Company Name:
+Your client name Your name
+123 Anywhere St, Any City 123 Anywhere St, Any City
+hello@reallygreatsite.com hello@reallygreatsite.com
+
+Your Item goes here 2 $ 25.00 $ 50.00
+
+Your Item goes here 2 $ 25.00 $ 50.00
+
+Your Item goes here 2 $ 25.00 $50.00
+
+Your Item goes here 2 $ 25.00 $ 50.00
+PAYMENT METHOD:
+* Bank Name: Howard Ong
+© Account No: 123-456-7890
+Shank Vo for your purchase!

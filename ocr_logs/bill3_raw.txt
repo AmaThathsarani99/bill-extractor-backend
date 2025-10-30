@@ -1,0 +1,18 @@
+Your Business Name INVOICE
+
+Street Address, City, ST ZIP Code Invoice #0001
+
+City, ST ZIP Code January 1, 2017
+
+BILL TO SITE ADDRESS
+
+This is a sample text. This is a sample text.
+
+Insert your desired text here. Insert your desired text here.
+1 Edit text here 9 9.99 9.99
+
+SUBTOTAL 99.99
+
+TAX 9.99% ශා 9.99
+
+TOTAL ම 9.99
